@@ -59,26 +59,22 @@
 ```text
 ai-operator-multi-mcp/
 │
+├── README.md
 ├── main.py
 ├── requirements.txt
 ├── .env.example
 ├── .gitignore
-├── README.md
 │
 ├── clients/
 │   ├── Ivanov_I.I/
-│   │   ├── contract.txt
-│   │   ├── notes.txt
-│   │   └── history.txt
-│   │
 │   ├── Petrov_P.P/
-│   │   ├── contract.txt
-│   │   ├── notes.txt
-│   │   └── history.txt
-│   │
-│   └── ...
+│   └── Sidorova_A.V/
+│
+├── data/
+│   └── clients.csv
 │
 └── reports/
+    └── .gitkeep
 ```
 
 ## Настройка и запуск
